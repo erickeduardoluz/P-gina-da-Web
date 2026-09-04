@@ -22,7 +22,7 @@ Como é um projeto puramente frontend estático, executá-lo é muito simples:
 
 ## ✍️ Autor
 
-**Matheus Cardoso**
+**Erick Eduardo**
 
 ---
 *Projeto criado com dedicação para aprender programação web!* 🚀
